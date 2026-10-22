@@ -1,6 +1,8 @@
 import random
 
 
+import utils.transport
+import utils.session
 def play_game(target=None, max_attempts=None):
     target = random.randint(1, 100) if not target else target   # allow tests to inject a fixed target
     attempts = 0
